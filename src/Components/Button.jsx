@@ -1,8 +1,13 @@
 import React from "react";
 
-const Button = ({ label, onClick, className, style }) => {
+const Button = ({ label, onClick, className, style, type = "button" }) => {
   return (
-    <button className={className} onClick={onClick} style={style}>
+    <button
+      type={type}
+      className={className}
+      onClick={onClick}
+      style={style}
+    >
       {label}
     </button>
   );

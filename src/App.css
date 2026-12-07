@@ -1373,3 +1373,367 @@ body {
 .dark .serviceSkillDivider {
   @apply border-blue-400/20;
 }
+
+/* ==============================
+   CONTACT SECTION
+============================== */
+
+.contactSection {
+  @apply relative overflow-hidden bg-white text-slate-900 transition-colors duration-300;
+}
+
+.dark .contactSection {
+  @apply bg-black text-white;
+}
+
+.contactAmbientGlow {
+  @apply pointer-events-none absolute -right-40 top-1/2 h-[520px] w-[520px] -translate-y-1/2 rounded-full bg-blue-500/10 blur-3xl;
+}
+
+.contactEyebrow {
+  @apply text-sm font-semibold tracking-[0.25em] text-blue-600;
+}
+
+.dark .contactEyebrow {
+  @apply text-blue-400;
+}
+
+.contactEyebrowLine {
+  @apply h-[2px] w-8 bg-blue-500;
+}
+
+.contactHeading {
+  @apply text-slate-900;
+}
+
+.contactHeading span {
+  @apply text-blue-600;
+}
+
+.dark .contactHeading {
+  @apply text-white;
+}
+
+.dark .contactHeading span {
+  @apply text-blue-400;
+}
+
+.contactSubtitle {
+  @apply text-slate-600;
+}
+
+.dark .contactSubtitle {
+  @apply text-slate-300;
+}
+
+.contactInfoCard {
+  @apply flex items-start gap-4 rounded-2xl border border-blue-100 bg-blue-50/60 p-5 transition-all duration-300;
+}
+
+.contactInfoCard:hover {
+  @apply -translate-y-1 border-blue-300 shadow-lg shadow-blue-500/10;
+}
+
+.dark .contactInfoCard {
+  @apply border-blue-900/70 bg-blue-950/40;
+}
+
+.dark .contactInfoCard:hover {
+  @apply border-blue-700;
+}
+
+.contactInfoIcon {
+  @apply flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-blue-500 text-xl text-white shadow-lg shadow-blue-500/20;
+}
+
+.contactInfoLabel,
+.contactFormKicker {
+  @apply text-xs font-bold tracking-[0.2em] text-blue-600;
+}
+
+.dark .contactInfoLabel,
+.dark .contactFormKicker {
+  @apply text-blue-400;
+}
+
+.contactInfoText {
+  @apply mt-2 font-Poppins text-sm leading-6 text-slate-600;
+}
+
+.dark .contactInfoText {
+  @apply text-slate-300;
+}
+
+.contactFormCard {
+  @apply relative overflow-hidden rounded-3xl border border-blue-100 bg-gradient-to-br from-white via-blue-50/70 to-blue-100/60 p-6 shadow-xl shadow-blue-500/10 sm:p-8 lg:p-10;
+}
+
+.contactFormCard::before {
+  content: "";
+  @apply absolute left-0 top-0 h-1 w-full bg-gradient-to-r from-blue-400 via-blue-600 to-blue-300;
+}
+
+.dark .contactFormCard {
+  @apply border-blue-900/70 bg-gradient-to-br from-slate-950 via-blue-950/50 to-slate-900 shadow-blue-950/40;
+}
+
+.contactFormTitle {
+  @apply mt-3 font-Poppins text-2xl font-bold text-slate-900 sm:text-3xl;
+}
+
+.dark .contactFormTitle {
+  @apply text-white;
+}
+
+.contactFormMark {
+  @apply flex h-12 w-12 shrink-0 items-center justify-center rounded-full border border-blue-200 bg-white text-xl text-blue-600 shadow-sm;
+}
+
+.dark .contactFormMark {
+  @apply border-blue-800 bg-slate-900 text-blue-400;
+}
+
+.contactFieldGroup {
+  @apply flex flex-col;
+}
+
+.contactFormLabel {
+  @apply font-Poppins text-sm font-semibold text-slate-700;
+}
+
+.dark .contactFormLabel {
+  @apply text-slate-200;
+}
+
+.contactField {
+  @apply mt-2 w-full rounded-2xl border border-blue-100 bg-white/80 px-4 py-3.5 font-Poppins text-sm text-slate-900 outline-none transition-all duration-300 placeholder:text-slate-400 focus:border-blue-500 focus:ring-4 focus:ring-blue-500/10 sm:text-base;
+}
+
+.contactField:focus {
+  box-shadow: 0 0 0 1px rgba(59, 130, 246, 0.35);
+}
+
+.dark .contactField {
+  @apply border-blue-900/70 bg-slate-950/70 text-white placeholder:text-slate-500;
+}
+
+.dark .contactField:focus {
+  @apply border-blue-500;
+}
+
+.contactFormNote {
+  @apply font-Poppins text-xs leading-6 text-slate-500;
+}
+
+.dark .contactFormNote {
+  @apply text-slate-400;
+}
+
+.contactSubmitButton {
+  @apply inline-flex items-center justify-center gap-3 rounded-2xl bg-blue-600 px-6 py-3.5 font-Poppins text-sm font-semibold text-white shadow-lg shadow-blue-500/20 transition-all duration-300 hover:-translate-y-1 hover:bg-blue-700 hover:shadow-blue-500/30;
+}
+
+/* ==============================
+   BLOGS SECTION
+============================== */
+
+.blogSection {
+  @apply relative overflow-hidden bg-white text-slate-900 transition-colors duration-300;
+}
+
+.dark .blogSection {
+  @apply bg-black text-white;
+}
+
+.blogEyebrow {
+  @apply text-sm font-semibold tracking-[0.25em] text-blue-600;
+}
+
+.dark .blogEyebrow {
+  @apply text-blue-400;
+}
+
+.blogEyebrowLine {
+  @apply h-[2px] w-8 bg-blue-500;
+}
+
+.blogHeading {
+  @apply text-slate-900;
+}
+
+.dark .blogHeading {
+  @apply text-white;
+}
+
+.blogSubtitle {
+  @apply text-slate-600;
+}
+
+.dark .blogSubtitle {
+  @apply text-slate-300;
+}
+
+.blogCard {
+  @apply relative flex h-full flex-col overflow-hidden rounded-3xl border border-blue-100 bg-gradient-to-br from-white via-blue-50/60 to-white p-6 shadow-sm transition-all duration-300 sm:p-8;
+}
+
+.blogCard::before {
+  content: "";
+  @apply absolute left-0 top-0 h-full w-1 bg-gradient-to-b from-blue-400 via-blue-600 to-transparent;
+}
+
+.blogCard:hover {
+  @apply -translate-y-1 border-blue-300 shadow-xl shadow-blue-500/10;
+}
+
+.dark .blogCard {
+  @apply border-blue-900/70 bg-gradient-to-br from-slate-950 via-blue-950/40 to-slate-950;
+}
+
+.dark .blogCard:hover {
+  @apply border-blue-700 shadow-blue-500/10;
+}
+
+.blogCategory {
+  @apply text-xs font-semibold uppercase tracking-[0.18em] text-blue-600;
+}
+
+.dark .blogCategory {
+  @apply text-blue-400;
+}
+
+.blogMeta {
+  @apply font-Poppins text-xs text-slate-500;
+}
+
+.dark .blogMeta {
+  @apply text-slate-400;
+}
+
+.blogCardTitle {
+  @apply mt-6 font-Poppins text-2xl font-bold leading-tight text-slate-900 sm:text-3xl;
+}
+
+.dark .blogCardTitle {
+  @apply text-white;
+}
+
+.blogExcerpt {
+  @apply mt-4 font-Poppins text-base font-medium leading-7 text-slate-700;
+}
+
+.dark .blogExcerpt {
+  @apply text-slate-200;
+}
+
+.blogContent {
+  @apply mt-5 space-y-4 font-Poppins text-sm leading-7 text-slate-600 sm:text-base;
+}
+
+.dark .blogContent {
+  @apply text-slate-300;
+}
+
+.blogTag {
+  @apply rounded-full border border-blue-200 bg-blue-50 px-3 py-1.5 text-xs font-medium text-blue-700;
+}
+
+.dark .blogTag {
+  @apply border-blue-800 bg-blue-950 text-blue-300;
+}
+
+.blogReadLabel {
+  @apply inline-flex items-center gap-2 text-sm font-semibold text-blue-600 transition-transform duration-300;
+}
+
+.blogCard:hover .blogReadLabel {
+  transform: translateX(4px);
+}
+
+.dark .blogReadLabel {
+  @apply text-blue-400;
+}
+
+.blogCardLink {
+  @apply block h-full;
+}
+
+.blogImageWrap {
+  @apply mt-6 h-[220px] min-h-[220px] w-full shrink-0 overflow-hidden rounded-2xl border border-blue-100 bg-slate-100;
+}
+
+.dark .blogImageWrap {
+  @apply border-blue-900/70 bg-slate-900;
+}
+
+.blogImage {
+  @apply h-full w-full object-cover transition-transform duration-500;
+}
+
+.blogCard:hover .blogImage {
+  transform: scale(1.04);
+}
+
+.blogDetailSection {
+  @apply bg-white text-slate-900 transition-colors duration-300;
+}
+
+.dark .blogDetailSection {
+  @apply bg-black text-white;
+}
+
+.blogBackLink {
+  @apply inline-flex items-center gap-2 font-Poppins text-sm font-semibold text-blue-600 transition-transform duration-300 hover:-translate-x-1;
+}
+
+.dark .blogBackLink {
+  @apply text-blue-400;
+}
+
+.blogDetailTitle {
+  @apply mt-5 font-Poppins text-3xl font-bold leading-tight text-slate-900 sm:text-4xl lg:text-5xl;
+}
+
+.dark .blogDetailTitle {
+  @apply text-white;
+}
+
+.blogDetailMeta {
+  @apply mt-4 font-Poppins text-sm text-slate-500;
+}
+
+.dark .blogDetailMeta {
+  @apply text-slate-400;
+}
+
+.blogDetailExcerpt {
+  @apply mx-auto mt-6 max-w-2xl font-Poppins text-base leading-8 text-slate-600 sm:text-lg;
+}
+
+.dark .blogDetailExcerpt {
+  @apply text-slate-300;
+}
+
+.blogDetailContent {
+  @apply mx-auto mt-10 max-w-[820px] font-Poppins text-base leading-8 text-slate-700 sm:text-lg;
+}
+
+.dark .blogDetailContent {
+  @apply text-slate-300;
+}
+
+.blogDetailContent > p + p {
+  @apply mt-6;
+}
+
+.blogDetailGallery {
+  @apply my-10 grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-3;
+}
+
+.blogDetailGallery img {
+  @apply h-56 w-full rounded-2xl border border-blue-100 object-cover shadow-sm;
+}
+
+.dark .blogDetailGallery img {
+  @apply border-blue-900/70;
+}

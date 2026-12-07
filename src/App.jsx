@@ -4,6 +4,8 @@ import { BrowserRouter, Routes, Route } from "react-router-dom";
 import { useEffect, useState } from "react";
 import Sections from "./sections/Sections";
 import Certificates from "./pages/Certificates";
+import Blogs from "./pages/Blogs";
+import BlogDetails from "./pages/BlogDetails";
 import ProjectDetails from "./pages/ProjectDetails";
 import Header from "./sections/Header";
 
@@ -64,6 +66,14 @@ function App() {
           <Route
             path="/myprojects"
             element={<Sections theme={theme} toggleTheme={toggleTheme} />}
+          />
+          <Route
+            path="/blogs"
+            element={<Blogs theme={theme} toggleTheme={toggleTheme} />}
+          />
+          <Route
+            path="/blogs/:id"
+            element={<BlogDetails theme={theme} toggleTheme={toggleTheme} />}
           />
           <Route
             path="/contact"

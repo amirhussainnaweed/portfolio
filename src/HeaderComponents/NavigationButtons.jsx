@@ -7,8 +7,8 @@ import {
   FiUser,
   FiBriefcase,
   FiCode,
+  FiBookOpen,
   FiAward,
-  FiMessageCircle,
   FiMail,
   FiDownload,
 } from "react-icons/fi";
@@ -19,12 +19,8 @@ const NavigationButtons = () => {
     { label: "About Me", path: "/aboutme", icon: FiUser },
     { label: "Services", path: "/services", icon: FiBriefcase },
     { label: "Projects", path: "/myprojects", icon: FiCode },
+    { label: "Blogs", path: "/blogs", icon: FiBookOpen },
     { label: "Certificates", path: "/certificates", icon: FiAward },
-    // {
-    //   label: "Testimonials",
-    //   path: "/testimonials",
-    //   icon: FiMessageCircle,
-    // },
     { label: "Contacts", path: "/contact", icon: FiMail },
   ];
 

@@ -1,6 +1,6 @@
 import React, { useState } from "react";
 import { Link } from "react-router-dom";
-import { motion, AnimatePresence } from "framer-motion";
+import { motion as Motion, AnimatePresence } from "framer-motion";
 import NavigationButtons from "../HeaderComponents/NavigationButtons";
 import Button from "../Components/Button";
 import {
@@ -8,8 +8,8 @@ import {
   FiUser,
   FiBriefcase,
   FiCode,
+  FiBookOpen,
   FiAward,
-  FiMessageCircle,
   FiMail,
   FiDownload,
 } from "react-icons/fi";
@@ -21,8 +21,8 @@ const Header = ({ theme, toggleTheme }) => {
     { label: "About Me", path: "/aboutme", icon: FiUser },
     { label: "Services", path: "/services", icon: FiBriefcase },
     { label: "Projects", path: "/myprojects", icon: FiCode },
+    { label: "Blogs", path: "/blogs", icon: FiBookOpen },
     { label: "Certificates", path: "/certificates", icon: FiAward },
-    { label: "Testimonials", path: "/testimonials", icon: FiMessageCircle },
     { label: "Contacts", path: "/contact", icon: FiMail },
   ];
   return (
@@ -94,7 +94,7 @@ const Header = ({ theme, toggleTheme }) => {
 
       <AnimatePresence>
         {show && (
-          <motion.div
+          <Motion.div
             initial={{ height: 0, opacity: 0 }}
             animate={{ height: "auto", opacity: 1 }}
             exit={{ height: 0, opacity: 0 }}
@@ -135,7 +135,7 @@ const Header = ({ theme, toggleTheme }) => {
                 setShow(false);
               }}
             />
-          </motion.div>
+          </Motion.div>
         )}
       </AnimatePresence>
     </div>

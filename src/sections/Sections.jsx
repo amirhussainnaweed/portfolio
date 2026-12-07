@@ -3,7 +3,6 @@ import Hero from "./Hero";
 import AboutMe from "./AboutMe";
 import Services from "./Services";
 import MyProjects from "./MyProjects";
-import Testimonial from "./Testimonial";
 import Contact from "./Contact";
 import Footer from "./Footer";
 import { useEffect } from "react";
@@ -34,9 +33,6 @@ const Sections = ({ theme, toggleTheme }) => {
       <section id="myprojects">
         <MyProjects theme={theme} toggleTheme={toggleTheme} />
       </section>
-      {/* <section id="testimonials">
-        <Testimonial theme={theme} toggleTheme={toggleTheme} />
-      </section> */}
       <section id="contact">
         <Contact theme={theme} toggleTheme={toggleTheme} />
         <Footer theme={theme} toggleTheme={toggleTheme} />
